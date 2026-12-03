@@ -363,6 +363,32 @@
 <ModelMatchRule CallsignPrefix="ETD" TypeCode="C700" ModelName="FSLTL_FAIB_A320_Etihad" /> 
 <ModelMatchRule CallsignPrefix="ETD" TypeCode="C510" ModelName="FSLTL_FAIB_A320_Etihad" /> 
 <ModelMatchRule CallsignPrefix="ETD" TypeCode="SF50" ModelName="FSLTL_FAIB_A320_Etihad" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="A19N" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="A20N" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="A32N" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="A21N" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="A318" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="A319" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="A320" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="A321" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="B712" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="B752" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="B753" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="CL60" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="GLEX" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="CONC" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="F70" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="F100" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="F28" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="MD82" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="MD83" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="MD88" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="B461" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="B462" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="B463" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="C700" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="C510" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
+<ModelMatchRule CallsignPrefix="FJL" TypeCode="SF50" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
 <ModelMatchRule CallsignPrefix="JES" TypeCode="A19N" ModelName="FSLTL_FAIB_A320_Smartbird" /> 
 <ModelMatchRule CallsignPrefix="JES" TypeCode="A20N" ModelName="FSLTL_FAIB_A320_Smartbird" /> 
 <ModelMatchRule CallsignPrefix="JES" TypeCode="A32N" ModelName="FSLTL_FAIB_A320_Smartbird" /> 
@@ -6747,6 +6773,34 @@
 <ModelMatchRule CallsignPrefix="GAF" TypeCode="C700" ModelName="FSLTL_FAIB_A319_German-Air-Force" /> 
 <ModelMatchRule CallsignPrefix="GAF" TypeCode="C510" ModelName="FSLTL_FAIB_A319_German-Air-Force" /> 
 <ModelMatchRule CallsignPrefix="GAF" TypeCode="SF50" ModelName="FSLTL_FAIB_A319_German-Air-Force" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B732" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B733" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B734" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B735" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B736" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B737" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B738" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B739" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B38M" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B39M" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B712" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B752" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B753" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="CL60" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="GLEX" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="CONC" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="F70" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="F100" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="F28" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="MD82" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="MD83" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="MD88" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B461" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B462" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="B463" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="C700" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="C510" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
+<ModelMatchRule CallsignPrefix="JNA" TypeCode="SF50" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
 <ModelMatchRule CallsignPrefix="QTR" TypeCode="A19N" ModelName="FSLTL_FAIB_A320_QTR-Qatar//FSLTL A320 QATAR SL" /> 
 <ModelMatchRule CallsignPrefix="QTR" TypeCode="A20N" ModelName="FSLTL_FAIB_A320_QTR-Qatar//FSLTL A320 QATAR SL" /> 
 <ModelMatchRule CallsignPrefix="QTR" TypeCode="A32N" ModelName="FSLTL_FAIB_A320_QTR-Qatar//FSLTL A320 QATAR SL" /> 
@@ -12181,32 +12235,6 @@
 <ModelMatchRule CallsignPrefix="FIA" TypeCode="C700" ModelName="FSLTL_FAIB_A320_FIA-FLYONE" /> 
 <ModelMatchRule CallsignPrefix="FIA" TypeCode="C510" ModelName="FSLTL_FAIB_A320_FIA-FLYONE" /> 
 <ModelMatchRule CallsignPrefix="FIA" TypeCode="SF50" ModelName="FSLTL_FAIB_A320_FIA-FLYONE" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="A19N" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="A20N" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="A32N" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="A21N" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="A318" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="A319" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="A320" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="A321" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="B712" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="B752" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="B753" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="CL60" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="GLEX" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="CONC" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="F70" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="F100" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="F28" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="MD82" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="MD83" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="MD88" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="B461" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="B462" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="B463" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="C700" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="C510" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
-<ModelMatchRule CallsignPrefix="FJL" TypeCode="SF50" ModelName="FSLTL_FAIB_A320_Fly-Jinnah" /> 
 <ModelMatchRule CallsignPrefix="FNX" TypeCode="A19N" ModelName="FSLTL A320 FNX Fenix Simulations" /> 
 <ModelMatchRule CallsignPrefix="FNX" TypeCode="A20N" ModelName="FSLTL A320 FNX Fenix Simulations" /> 
 <ModelMatchRule CallsignPrefix="FNX" TypeCode="A32N" ModelName="FSLTL A320 FNX Fenix Simulations" /> 
@@ -13661,34 +13689,6 @@
 <ModelMatchRule CallsignPrefix="WYB" TypeCode="C700" ModelName="FSLTL_FAIB_A320_WybeAir_SL_Fictional//FSLTL_FAIB_A320_WybeAir_Fictional" /> 
 <ModelMatchRule CallsignPrefix="WYB" TypeCode="C510" ModelName="FSLTL_FAIB_A320_WybeAir_SL_Fictional//FSLTL_FAIB_A320_WybeAir_Fictional" /> 
 <ModelMatchRule CallsignPrefix="WYB" TypeCode="SF50" ModelName="FSLTL_FAIB_A320_WybeAir_SL_Fictional//FSLTL_FAIB_A320_WybeAir_Fictional" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B732" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B733" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B734" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B735" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B736" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B737" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B738" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B739" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B38M" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B39M" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B712" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B752" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B753" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="CL60" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="GLEX" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="CONC" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="F70" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="F100" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="F28" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="MD82" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="MD83" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="MD88" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B461" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B462" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="B463" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="C700" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="C510" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
-<ModelMatchRule CallsignPrefix="JNA" TypeCode="SF50" ModelName="FSLTL_FAIB_B738_JNA-Jin Air" /> 
 <ModelMatchRule CallsignPrefix="SWT" TypeCode="B732" ModelName="FSLTL_FAIB_B733F_Swift_Cargo_Historical" /> 
 <ModelMatchRule CallsignPrefix="SWT" TypeCode="B733" ModelName="FSLTL_FAIB_B733F_Swift_Cargo_Historical" /> 
 <ModelMatchRule CallsignPrefix="SWT" TypeCode="B734" ModelName="FSLTL_FAIB_B733F_Swift_Cargo_Historical" /> 
