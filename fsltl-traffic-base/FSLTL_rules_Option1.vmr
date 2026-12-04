@@ -1676,7 +1676,7 @@
 <ModelMatchRule CallsignPrefix="GFA" TypeCode="A318" ModelName="FSLTL_FAIB_A320_GFA-Gulf Air" /> 
 <ModelMatchRule CallsignPrefix="GFA" TypeCode="A319" ModelName="FSLTL_FAIB_A320_GFA-Gulf Air" /> 
 <ModelMatchRule CallsignPrefix="GFA" TypeCode="A320" ModelName="FSLTL_FAIB_A320_GFA-Gulf Air" /> 
-<ModelMatchRule CallsignPrefix="GFA" TypeCode="A321" ModelName="FSLTL_FAIB_A321_GFA-Gulf Air" /> 
+<ModelMatchRule CallsignPrefix="GFA" TypeCode="A321" ModelName="FSLTL_FAIB_A321_GFA_Gulf-Air_Historical" /> 
 <ModelMatchRule CallsignPrefix="GFA" TypeCode="A342" ModelName="FSLTL_TFS_A343_Gulf-Air_Historical" /> 
 <ModelMatchRule CallsignPrefix="GFA" TypeCode="A343" ModelName="FSLTL_TFS_A343_Gulf-Air_Historical" /> 
 <ModelMatchRule CallsignPrefix="GFA" TypeCode="A345" ModelName="FSLTL_TFS_A343_Gulf-Air_Historical" /> 
