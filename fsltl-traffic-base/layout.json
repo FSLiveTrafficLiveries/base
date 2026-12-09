@@ -27331,31 +27331,6 @@
             "date": 134064038713189888
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A332_BRU/FSLTL_A332_BRU/aircraft.cfg",
-            "size": 913,
-            "date": 134412726389620498
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_A332_BRU/FSLTL_A332_BRU/model.BRU/model.cfg",
-            "size": 60,
-            "date": 134412726389625494
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_A332_BRU/FSLTL_A332_BRU/texture.BRU/texture.cfg",
-            "size": 49,
-            "date": 134412726390585784
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_A332_BRU/FSLTL_A332_BRU/texture.BRU/TFS_A332_RR_T.PNG.dds",
-            "size": 22369796,
-            "date": 134412726390570788
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_A332_BRU/FSLTL_A332_BRU/texture.BRU/TFS_A332_RR_T.PNG.dds.json",
-            "size": 104,
-            "date": 134412726390580810
-        },
-        {
             "path": "SimObjects/Airplanes/FSLTL_A332_BRU/model.BRU/model.cfg",
             "size": 60,
             "date": 134063398498700828
@@ -88719,41 +88694,6 @@
             "path": "SimObjects/Airplanes/FSLTL_CRJ7_TUA/aircraft.cfg",
             "size": 942,
             "date": 134064040630969184
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_CRJ7_TUA/FSLTL_CRJ7_TUA/aircraft.cfg",
-            "size": 939,
-            "date": 134412726394166966
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_CRJ7_TUA/FSLTL_CRJ7_TUA/model.TUA/model.cfg",
-            "size": 64,
-            "date": 134412726394176960
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_CRJ7_TUA/FSLTL_CRJ7_TUA/texture.TUA/CRJ_700_1_T.PNG.dds",
-            "size": 5592580,
-            "date": 134412726394391988
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_CRJ7_TUA/FSLTL_CRJ7_TUA/texture.TUA/CRJ_700_1_T.PNG.dds.json",
-            "size": 104,
-            "date": 134412726394401980
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_CRJ7_TUA/FSLTL_CRJ7_TUA/texture.TUA/CRJ_700_2_T.PNG.dds",
-            "size": 5592580,
-            "date": 134412726394677136
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_CRJ7_TUA/FSLTL_CRJ7_TUA/texture.TUA/CRJ_700_2_T.PNG.dds.json",
-            "size": 104,
-            "date": 134412726394692142
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_CRJ7_TUA/FSLTL_CRJ7_TUA/texture.TUA/texture.cfg",
-            "size": 49,
-            "date": 134412726394697132
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_CRJ7_TUA/model.TUA/model.cfg",
