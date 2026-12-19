@@ -1053,7 +1053,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A20N/aircraft.cfg",
             "size": 25933,
-            "date": 134412726798683072
+            "date": 134421237918181200
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A20N/engines.cfg",
@@ -5292,8 +5292,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A21N/aircraft.cfg",
-            "size": 15185,
-            "date": 134412726799578294
+            "size": 15946,
+            "date": 134421237918231204
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A21N/engines.cfg",
@@ -5501,27 +5501,27 @@
             "date": 134046408790937000
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR/aircraft.cfg",
-            "size": 906,
-            "date": 134046408790927010
+            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR_VTSM/aircraft.cfg",
+            "size": 921,
+            "date": 134420432199432498
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR/model.AAR/model.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR_VTSM/model.AAR/model.cfg",
             "size": 69,
             "date": 134046408790922026
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR/texture.AAR/FAIB_A321_CFML_T.PNG.dds",
+            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR_VTSM/texture.AAR/FAIB_A321_CFML_T.PNG.dds",
             "size": 22369776,
             "date": 134046408790896996
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR/texture.AAR/FAIB_A321_CFML_T.PNG.dds.json",
+            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR_VTSM/texture.AAR/FAIB_A321_CFML_T.PNG.dds.json",
             "size": 104,
             "date": 134046408790400908
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR/texture.AAR/texture.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_A21N_AAR_VTSM/texture.AAR/texture.cfg",
             "size": 49,
             "date": 134046408790400908
         },
@@ -9173,7 +9173,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A306/aircraft.cfg",
             "size": 3623,
-            "date": 134412719580311378
+            "date": 134421237918246214
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A306/engines.cfg",
@@ -9363,7 +9363,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A306F/aircraft.cfg",
             "size": 2896,
-            "date": 134412719580321374
+            "date": 134421237918256248
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A306F/engines.cfg",
@@ -9888,7 +9888,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A30B/aircraft.cfg",
             "size": 1348,
-            "date": 134412719580286374
+            "date": 134421237918236208
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A30B/engines.cfg",
@@ -10018,7 +10018,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A30BF/aircraft.cfg",
             "size": 2104,
-            "date": 134412719580296378
+            "date": 134421237918241218
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A30BF/engines.cfg",
@@ -10208,7 +10208,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A319/aircraft.cfg",
             "size": 34564,
-            "date": 134412719580406382
+            "date": 134421237918301284
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A319/engines.cfg",
@@ -13632,8 +13632,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A320/aircraft.cfg",
-            "size": 71078,
-            "date": 134412726799583294
+            "size": 73462,
+            "date": 134421237918406388
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A320/engines.cfg",
@@ -22088,7 +22088,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A321/aircraft.cfg",
             "size": 25060,
-            "date": 134412719580741554
+            "date": 134421237918461388
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A321/engines.cfg",
@@ -22458,7 +22458,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A321F/aircraft.cfg",
             "size": 4539,
-            "date": 134412719580771552
+            "date": 134421237918491400
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A321F/engines.cfg",
@@ -22776,27 +22776,27 @@
             "date": 134063398497170772
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A321_AAR/aircraft.cfg",
-            "size": 937,
-            "date": 134046408063954390
+            "path": "SimObjects/Airplanes/FSLTL_A321_AAR_VTSM/aircraft.cfg",
+            "size": 952,
+            "date": 134420432357962298
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A321_AAR/model.AAR/model.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_A321_AAR_VTSM/model.AAR/model.cfg",
             "size": 63,
             "date": 134046408063949398
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A321_AAR/texture.AAR/FAIB_A321_IAE_T.PNG.dds",
+            "path": "SimObjects/Airplanes/FSLTL_A321_AAR_VTSM/texture.AAR/FAIB_A321_IAE_T.PNG.dds",
             "size": 22369776,
             "date": 134046408063909386
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A321_AAR/texture.AAR/FAIB_A321_IAE_T.PNG.dds.json",
+            "path": "SimObjects/Airplanes/FSLTL_A321_AAR_VTSM/texture.AAR/FAIB_A321_IAE_T.PNG.dds.json",
             "size": 104,
             "date": 134046408063554390
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A321_AAR/texture.AAR/texture.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_A321_AAR_VTSM/texture.AAR/texture.cfg",
             "size": 49,
             "date": 134046408063549390
         },
@@ -26463,7 +26463,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A332/aircraft.cfg",
             "size": 28193,
-            "date": 134412719580941554
+            "date": 134421237918581392
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A332/engines.cfg",
@@ -26708,7 +26708,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A332F/aircraft.cfg",
             "size": 10802,
-            "date": 134412719580961554
+            "date": 134421237918596382
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A332F/engines.cfg",
@@ -28918,7 +28918,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A333/aircraft.cfg",
             "size": 12311,
-            "date": 134412719580856556
+            "date": 134421237918531396
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A333/engines.cfg",
@@ -29163,7 +29163,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A333F/aircraft.cfg",
             "size": 7008,
-            "date": 134412726804455268
+            "date": 134421237918546378
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A333F/engines.cfg",
@@ -29436,27 +29436,27 @@
             "date": 134375416596452312
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A333_AAR/aircraft.cfg",
-            "size": 1003,
-            "date": 134046407755621762
+            "path": "SimObjects/Airplanes/FSLTL_A333_AAR_VTSM/aircraft.cfg",
+            "size": 1014,
+            "date": 134420432521833238
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A333_AAR/model.AAR-Asiana/model.CFG",
+            "path": "SimObjects/Airplanes/FSLTL_A333_AAR_VTSM/model.AAR-Asiana/model.CFG",
             "size": 60,
             "date": 134046407755616776
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A333_AAR/TEXTURE.AAR-ASIANA/texture.CFG",
+            "path": "SimObjects/Airplanes/FSLTL_A333_AAR_VTSM/TEXTURE.AAR-ASIANA/texture.CFG",
             "size": 47,
             "date": 134046407755611770
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A333_AAR/TEXTURE.AAR-ASIANA/TFS_A333_PW_T.PNG.DDS",
+            "path": "SimObjects/Airplanes/FSLTL_A333_AAR_VTSM/TEXTURE.AAR-ASIANA/TFS_A333_PW_T.PNG.DDS",
             "size": 11184952,
             "date": 134046407755606766
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A333_AAR/TEXTURE.AAR-ASIANA/TFS_A333_PW_T.PNG.DDS.json",
+            "path": "SimObjects/Airplanes/FSLTL_A333_AAR_VTSM/TEXTURE.AAR-ASIANA/TFS_A333_PW_T.PNG.DDS.json",
             "size": 102,
             "date": 134046407755276770
         },
@@ -31983,7 +31983,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A343/aircraft.cfg",
             "size": 4327,
-            "date": 134412719580986542
+            "date": 134421237918611386
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A343/engines.cfg",
@@ -32988,7 +32988,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A346/aircraft.cfg",
             "size": 2060,
-            "date": 134412719581006544
+            "date": 134421237918626394
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A346/engines.cfg",
@@ -33638,7 +33638,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A359/aircraft.cfg",
             "size": 3186,
-            "date": 134412719581086586
+            "date": 134421237918656402
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A359/engines.cfg",
@@ -33761,27 +33761,27 @@
             "date": 134046407524776144
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A359_AAR/aircraft.cfg",
-            "size": 1073,
-            "date": 134046407524766160
+            "path": "SimObjects/Airplanes/FSLTL_A359_AAR_VTSM/aircraft.cfg",
+            "size": 1075,
+            "date": 134420432738275002
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A359_AAR/model.AAR/model.CFG",
+            "path": "SimObjects/Airplanes/FSLTL_A359_AAR_VTSM/model.AAR/model.CFG",
             "size": 224,
             "date": 134046407524761148
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A359_AAR/TEXTURE.AAR/FSPXA350900_T.PNG.DDS",
+            "path": "SimObjects/Airplanes/FSLTL_A359_AAR_VTSM/TEXTURE.AAR/FSPXA350900_T.PNG.DDS",
             "size": 16777344,
             "date": 134046407524756148
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A359_AAR/TEXTURE.AAR/FSPXA350900_T.PNG.DDS.json",
+            "path": "SimObjects/Airplanes/FSLTL_A359_AAR_VTSM/TEXTURE.AAR/FSPXA350900_T.PNG.DDS.json",
             "size": 119,
             "date": 134046407524381146
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A359_AAR/TEXTURE.AAR/texture.CFG",
+            "path": "SimObjects/Airplanes/FSLTL_A359_AAR_VTSM/TEXTURE.AAR/texture.CFG",
             "size": 45,
             "date": 134046407524376146
         },
@@ -36108,7 +36108,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_A388/aircraft.cfg",
             "size": 2582,
-            "date": 134412719581111586
+            "date": 134421237918671406
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_A388/engines.cfg",
@@ -36246,37 +36246,37 @@
             "date": 134046407424027634
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A388_AAR/aircraft.cfg",
-            "size": 1051,
-            "date": 134046407423487640
+            "path": "SimObjects/Airplanes/FSLTL_A388_AAR_VTSM/aircraft.cfg",
+            "size": 1062,
+            "date": 134420432909142976
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A388_AAR/model.AAR/model.CFG",
+            "path": "SimObjects/Airplanes/FSLTL_A388_AAR_VTSM/model.AAR/model.CFG",
             "size": 62,
             "date": 134046407423487640
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A388_AAR/texture.AAR/texture.CFG",
+            "path": "SimObjects/Airplanes/FSLTL_A388_AAR_VTSM/texture.AAR/texture.CFG",
             "size": 49,
             "date": 134046407423482630
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A388_AAR/texture.AAR/TFS_A380_RR_A_PK.PNG.DDS",
+            "path": "SimObjects/Airplanes/FSLTL_A388_AAR_VTSM/texture.AAR/TFS_A380_RR_A_PK.PNG.DDS",
             "size": 5592560,
             "date": 134046407423477626
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A388_AAR/texture.AAR/TFS_A380_RR_A_PK.PNG.DDS.json",
+            "path": "SimObjects/Airplanes/FSLTL_A388_AAR_VTSM/texture.AAR/TFS_A380_RR_A_PK.PNG.DDS.json",
             "size": 102,
             "date": 134046407423387642
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A388_AAR/texture.AAR/TFS_A380_RR_B_PK.PNG.DDS",
+            "path": "SimObjects/Airplanes/FSLTL_A388_AAR_VTSM/texture.AAR/TFS_A380_RR_B_PK.PNG.DDS",
             "size": 5592560,
             "date": 134046407423382648
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_A388_AAR/texture.AAR/TFS_A380_RR_B_PK.PNG.DDS.json",
+            "path": "SimObjects/Airplanes/FSLTL_A388_AAR_VTSM/texture.AAR/TFS_A380_RR_B_PK.PNG.DDS.json",
             "size": 102,
             "date": 134046407423297642
         },
@@ -51278,7 +51278,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_AT45/aircraft.cfg",
             "size": 15500,
-            "date": 134412719581131588
+            "date": 134421237918686390
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_AT45/engines.cfg",
@@ -51883,7 +51883,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_AT46/aircraft.cfg",
             "size": 14625,
-            "date": 134412719581151584
+            "date": 134421237918701388
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_AT46/engines.cfg",
@@ -52337,8 +52337,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_AT75/aircraft.cfg",
-            "size": 19096,
-            "date": 134412719581191640
+            "size": 19831,
+            "date": 134421237918726392
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_AT75/engines.cfg",
@@ -52503,7 +52503,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_AT75F/aircraft.cfg",
             "size": 5091,
-            "date": 134412719581201642
+            "date": 134421237918736410
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_AT75F/engines.cfg",
@@ -54127,8 +54127,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_AT76/aircraft.cfg",
-            "size": 20646,
-            "date": 134412726804465270
+            "size": 21381,
+            "date": 134421237918771450
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_AT76/engines.cfg",
@@ -56403,7 +56403,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B733/aircraft.cfg",
             "size": 34195,
-            "date": 134412719581296644
+            "date": 134421237918791440
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B733/engines.cfg",
@@ -56583,7 +56583,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B733F/aircraft.cfg",
             "size": 15174,
-            "date": 134412719581301652
+            "date": 134421237918801444
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B733F/engines.cfg",
@@ -57532,8 +57532,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B734/aircraft.cfg",
-            "size": 25435,
-            "date": 134412719581326654
+            "size": 26936,
+            "date": 134421237918816438
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B734/engines.cfg",
@@ -57673,7 +57673,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B734F/aircraft.cfg",
             "size": 19599,
-            "date": 134412719581331644
+            "date": 134421237918821456
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B734F/engines.cfg",
@@ -58208,7 +58208,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B737/aircraft.cfg",
             "size": 33118,
-            "date": 134412719581386652
+            "date": 134421237918861444
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B737/engines.cfg",
@@ -58383,7 +58383,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B737F/aircraft.cfg",
             "size": 4411,
-            "date": 134412719581401648
+            "date": 134421237918876440
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B737F/engines.cfg",
@@ -60146,31 +60146,6 @@
             "date": 134046406491762914
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_ARIZONA_ONE/aircraft.cfg",
-            "size": 972,
-            "date": 134412726805370604
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_ARIZONA_ONE/model.SWA/model.cfg",
-            "size": 65,
-            "date": 134375416991179592
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_ARIZONA_ONE/texture.SWA/FAIB_737_700_T.PNG.dds",
-            "size": 22369796,
-            "date": 134375416991895154
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_ARIZONA_ONE/texture.SWA/FAIB_737_700_T.PNG.dds.json",
-            "size": 104,
-            "date": 134375416991895154
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_ARIZONA_ONE/texture.SWA/texture.cfg",
-            "size": 49,
-            "date": 134375416991900158
-        },
-        {
             "path": "SimObjects/Airplanes/FSLTL_B737_SWA_BW/aircraft.cfg",
             "size": 914,
             "date": 134046406491752912
@@ -60194,81 +60169,6 @@
             "path": "SimObjects/Airplanes/FSLTL_B737_SWA_BW/texture.SWA/texture.cfg",
             "size": 49,
             "date": 134046406491352914
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_FLORIDA_ONE/aircraft.cfg",
-            "size": 970,
-            "date": 134412726805385604
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_FLORIDA_ONE/model.SWA/model.cfg",
-            "size": 65,
-            "date": 134375416991910162
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_FLORIDA_ONE/texture.SWA/FAIB_737_700_T.PNG.dds",
-            "size": 22369796,
-            "date": 134375416992769634
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_FLORIDA_ONE/texture.SWA/FAIB_737_700_T.PNG.dds.json",
-            "size": 104,
-            "date": 134375416992769634
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_FLORIDA_ONE/texture.SWA/texture.cfg",
-            "size": 49,
-            "date": 134375416992774644
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MARYLAND_ONE/aircraft.cfg",
-            "size": 971,
-            "date": 134412726805395604
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MARYLAND_ONE/model.SWA/model.cfg",
-            "size": 64,
-            "date": 134375416992779634
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MARYLAND_ONE/texture.SWA/FAIB_737_700_T.PNG.dds",
-            "size": 22369796,
-            "date": 134375416993244632
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MARYLAND_ONE/texture.SWA/FAIB_737_700_T.PNG.dds.json",
-            "size": 104,
-            "date": 134375416993249658
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MARYLAND_ONE/texture.SWA/texture.cfg",
-            "size": 49,
-            "date": 134375416993249658
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MISSOURI_ONE/aircraft.cfg",
-            "size": 971,
-            "date": 134412726805400602
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MISSOURI_ONE/model.SWA/model.cfg",
-            "size": 65,
-            "date": 134375416993259644
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MISSOURI_ONE/texture.SWA/FAIB_737_700_T.PNG.dds",
-            "size": 22369796,
-            "date": 134375416993869646
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MISSOURI_ONE/texture.SWA/FAIB_737_700_T.PNG.dds.json",
-            "size": 104,
-            "date": 134375416993869646
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B737_SWA_MISSOURI_ONE/texture.SWA/texture.cfg",
-            "size": 49,
-            "date": 134375416993874662
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B737_SWA_SSW/aircraft.cfg",
@@ -60677,8 +60577,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B738/aircraft.cfg",
-            "size": 37657,
-            "date": 134412726805415604
+            "size": 38443,
+            "date": 134421237918981646
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B738/engines.cfg",
@@ -60917,8 +60817,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B738F/aircraft.cfg",
-            "size": 22963,
-            "date": 134412719581641686
+            "size": 22178,
+            "date": 134421237919031640
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B738F/engines.cfg",
@@ -68351,81 +68251,6 @@
             "date": 134046406105028394
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_CALIFORNIA_ONE/aircraft.cfg",
-            "size": 973,
-            "date": 134412726805550632
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_CALIFORNIA_ONE/model.SWA/model.cfg",
-            "size": 70,
-            "date": 134375417162082028
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_CALIFORNIA_ONE/texture.SWA/FAIB_737_800_T.PNG.dds",
-            "size": 16777344,
-            "date": 134375417162596264
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_CALIFORNIA_ONE/texture.SWA/FAIB_737_800_T.PNG.dds.json",
-            "size": 104,
-            "date": 134375417162601266
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_CALIFORNIA_ONE/texture.SWA/texture.cfg",
-            "size": 49,
-            "date": 134375417162601266
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_FREEDOM_ONE/aircraft.cfg",
-            "size": 970,
-            "date": 134412726805555634
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_FREEDOM_ONE/model.SWA/model.cfg",
-            "size": 70,
-            "date": 134375417162611270
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_FREEDOM_ONE/texture.SWA/FAIB_737_800_T.PNG.dds",
-            "size": 16777344,
-            "date": 134375417163161610
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_FREEDOM_ONE/texture.SWA/FAIB_737_800_T.PNG.dds.json",
-            "size": 104,
-            "date": 134375417163166608
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_FREEDOM_ONE/texture.SWA/texture.cfg",
-            "size": 49,
-            "date": 134375417163166608
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_ILLINOIS_ONE/aircraft.cfg",
-            "size": 971,
-            "date": 134412726805560634
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_ILLINOIS_ONE/model.SWA/model.cfg",
-            "size": 70,
-            "date": 134375417163176610
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_ILLINOIS_ONE/texture.SWA/FAIB_737_800_T.PNG.dds",
-            "size": 16777344,
-            "date": 134375417163586596
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_ILLINOIS_ONE/texture.SWA/FAIB_737_800_T.PNG.dds.json",
-            "size": 104,
-            "date": 134375417163591600
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_ILLINOIS_ONE/texture.SWA/texture.cfg",
-            "size": 49,
-            "date": 134375417163591600
-        },
-        {
             "path": "SimObjects/Airplanes/FSLTL_B738_SWA_LONE_STAR_ONE/aircraft.cfg",
             "size": 962,
             "date": 134412726805565638
@@ -68449,31 +68274,6 @@
             "path": "SimObjects/Airplanes/FSLTL_B738_SWA_LONE_STAR_ONE/texture.SWA/texture.cfg",
             "size": 49,
             "date": 134046406104698384
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_NEVADA_ONE/aircraft.cfg",
-            "size": 969,
-            "date": 134412726805570634
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_NEVADA_ONE/model.SWA/model.cfg",
-            "size": 70,
-            "date": 134375417163606616
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_NEVADA_ONE/texture.SWA/FAIB_737_800_T.PNG.dds",
-            "size": 16777344,
-            "date": 134375417163976622
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_NEVADA_ONE/texture.SWA/FAIB_737_800_T.PNG.dds.json",
-            "size": 104,
-            "date": 134375417163976622
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_B738_SWA_NEVADA_ONE/texture.SWA/texture.cfg",
-            "size": 49,
-            "date": 134375417163981626
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B738_SWA_NEW_MEXICO_ONE/aircraft.cfg",
@@ -69793,7 +69593,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B739/aircraft.cfg",
             "size": 8304,
-            "date": 134412726805610618
+            "date": 134421237919051654
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B739/engines.cfg",
@@ -70978,7 +70778,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B744/aircraft.cfg",
             "size": 7379,
-            "date": 134412719581926878
+            "date": 134421237919171628
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B744/engines.cfg",
@@ -71223,7 +71023,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B744F/aircraft.CFG",
             "size": 7141,
-            "date": 134412719581956878
+            "date": 134421237919181628
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B744F/engines.cfg",
@@ -71461,27 +71261,27 @@
             "date": 134046405845448820
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR/aircraft.cfg",
-            "size": 947,
-            "date": 134046405841808340
+            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR_VTSM/aircraft.cfg",
+            "size": 949,
+            "date": 134420433204246032
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR/model.AAR/model.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR_VTSM/model.AAR/model.cfg",
             "size": 65,
             "date": 134046405841768358
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR/texture.AAR/FAIB_B7474F_GE_T.PNG.DDS",
+            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR_VTSM/texture.AAR/FAIB_B7474F_GE_T.PNG.DDS",
             "size": 22369776,
             "date": 134046405841758344
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR/texture.AAR/FAIB_B7474F_GE_T.PNG.DDS.json",
+            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR_VTSM/texture.AAR/FAIB_B7474F_GE_T.PNG.DDS.json",
             "size": 119,
             "date": 134046405841525162
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR/texture.AAR/texture.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_B744F_AAR_VTSM/texture.AAR/texture.cfg",
             "size": 50,
             "date": 134046405841520164
         },
@@ -72753,7 +72553,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B748/aircraft.CFG",
             "size": 3320,
-            "date": 134412719581991882
+            "date": 134421237919196630
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B748/engines.cfg",
@@ -72883,7 +72683,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B748F/aircraft.CFG",
             "size": 2566,
-            "date": 134412719582001884
+            "date": 134421237919206628
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B748F/engines.cfg",
@@ -73857,8 +73657,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B763/aircraft.CFG",
-            "size": 9901,
-            "date": 134412719582051914
+            "size": 9142,
+            "date": 134421237919236630
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B763/engines.cfg",
@@ -74263,7 +74063,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B763F/aircraft.CFG",
             "size": 10666,
-            "date": 134412719582071910
+            "date": 134421237919251650
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B763F/engines.cfg",
@@ -76488,7 +76288,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B772/aircraft.cfg",
             "size": 11321,
-            "date": 134412719582101914
+            "date": 134421237919271674
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B772/engines.cfg",
@@ -76741,27 +76541,27 @@
             "date": 134046405524111630
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B772_AAR/aircraft.cfg",
-            "size": 914,
-            "date": 134046405524101630
+            "path": "SimObjects/Airplanes/FSLTL_B772_AAR_VTSM/aircraft.cfg",
+            "size": 916,
+            "date": 134420433391398642
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B772_AAR/model.AAR/model.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_B772_AAR_VTSM/model.AAR/model.cfg",
             "size": 64,
             "date": 134046405524101630
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B772_AAR/texture.AAR/texture.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_B772_AAR_VTSM/texture.AAR/texture.cfg",
             "size": 47,
             "date": 134046405524096630
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B772_AAR/texture.AAR/TFS_B772PW_T.png.dds",
+            "path": "SimObjects/Airplanes/FSLTL_B772_AAR_VTSM/texture.AAR/TFS_B772PW_T.png.dds",
             "size": 22369776,
             "date": 134046405524091622
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B772_AAR/texture.AAR/TFS_B772PW_T.png.dds.json",
+            "path": "SimObjects/Airplanes/FSLTL_B772_AAR_VTSM/texture.AAR/TFS_B772PW_T.png.dds.json",
             "size": 104,
             "date": 134046405523821630
         },
@@ -77733,7 +77533,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B77L/aircraft.cfg",
             "size": 5341,
-            "date": 134412719581751806
+            "date": 134421237919076648
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B77L/engines.cfg",
@@ -77873,7 +77673,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B77LF/aircraft.cfg",
             "size": 5352,
-            "date": 134412719581761794
+            "date": 134421237919086638
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B77LF/engines.cfg",
@@ -79231,27 +79031,27 @@
             "date": 134046405470456504
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC/aircraft.cfg",
-            "size": 899,
-            "date": 134046405470446504
+            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC_VTSM/aircraft.cfg",
+            "size": 915,
+            "date": 134416794499182702
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC/model.AIC/model.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC_VTSM/model.AIC/model.cfg",
             "size": 60,
             "date": 134046405470336504
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC/texture.AIC/texture.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC_VTSM/texture.AIC/texture.cfg",
             "size": 49,
             "date": 134046405470331504
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC/texture.AIC/TFS_B772LR_T.PNG.dds",
+            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC_VTSM/texture.AIC/TFS_B772LR_T.PNG.dds",
             "size": 22369776,
             "date": 134046405470321506
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC/texture.AIC/TFS_B772LR_T.PNG.dds.json",
+            "path": "SimObjects/Airplanes/FSLTL_B77L_AIC_VTSM/texture.AIC/TFS_B772LR_T.PNG.dds.json",
             "size": 104,
             "date": 134046405468285568
         },
@@ -79788,7 +79588,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B77W/aircraft.cfg",
             "size": 4335,
-            "date": 134412719581856884
+            "date": 134421237919131650
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B77W/engines.cfg",
@@ -79918,7 +79718,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B77WF/aircraft.cfg",
             "size": 1304,
-            "date": 134412719581886878
+            "date": 134421237919151630
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B77WF/engines.cfg",
@@ -82323,7 +82123,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B788/aircraft.cfg",
             "size": 6112,
-            "date": 134412719582136918
+            "date": 134421237919291652
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B788/engines.cfg",
@@ -83643,7 +83443,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_B789/aircraft.cfg",
             "size": 3802,
-            "date": 134412726806180906
+            "date": 134421237919326682
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B789/engines.cfg",
@@ -86212,8 +86012,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B78X/aircraft.cfg",
-            "size": 2794,
-            "date": 134412719582197008
+            "size": 3542,
+            "date": 134421237919331670
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_B78X/engines.cfg",
@@ -86688,7 +86488,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_BCS1/aircraft.cfg",
             "size": 2086,
-            "date": 134412719582207006
+            "date": 134421237919341650
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_BCS1/engines.cfg",
@@ -87038,7 +86838,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_BCS3/aircraft.cfg",
             "size": 3563,
-            "date": 134412719582232010
+            "date": 134421237919356648
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_BCS3/engines.cfg",
@@ -88008,7 +87808,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_CRJ7/aircraft.cfg",
             "size": 4916,
-            "date": 134412719582247004
+            "date": 134421237919366650
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_CRJ7/engines.cfg",
@@ -88873,7 +88673,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_CRJX/aircraft.cfg",
             "size": 2823,
-            "date": 134412719582257002
+            "date": 134421237919376650
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_CRJX/engines.cfg",
@@ -89036,27 +88836,27 @@
             "date": 134375417744108816
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY/aircraft.cfg",
-            "size": 894,
-            "date": 134375417744118804
+            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY_VTSM/aircraft.cfg",
+            "size": 905,
+            "date": 134417915964296136
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY/model.BCY/model.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY_VTSM/model.BCY/model.cfg",
             "size": 56,
             "date": 134375417744128824
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY/texture.BCY/FSLTL_CRJX_T.PNG.dds",
+            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY_VTSM/texture.BCY/FSLTL_CRJX_T.PNG.dds",
             "size": 5592580,
             "date": 134375417744313876
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY/texture.BCY/FSLTL_CRJX_T.PNG.dds.json",
+            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY_VTSM/texture.BCY/FSLTL_CRJX_T.PNG.dds.json",
             "size": 102,
             "date": 134375417744318892
         },
         {
-            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY/texture.BCY/texture.cfg",
+            "path": "SimObjects/Airplanes/FSLTL_CRJX_BCY_VTSM/texture.BCY/texture.cfg",
             "size": 47,
             "date": 134375417744323884
         },
@@ -89068,7 +88868,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_DH8C/aircraft.cfg",
             "size": 22711,
-            "date": 134412719582272002
+            "date": 134421237919386650
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_DH8C/engines.cfg",
@@ -89657,8 +89457,8 @@
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_DH8D/aircraft.cfg",
-            "size": 21947,
-            "date": 134412719582312002
+            "size": 22707,
+            "date": 134421237919406686
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_DH8D/engines.cfg",
@@ -91198,7 +90998,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_DHC6/aircraft.cfg",
             "size": 43264,
-            "date": 134412719582322008
+            "date": 134421237919426724
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_DHC6/engines.cfg",
@@ -91458,7 +91258,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_E170/aircraft.cfg",
             "size": 8070,
-            "date": 134412719582357004
+            "date": 134421237919451740
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_E170/engines.cfg",
@@ -91594,31 +91394,6 @@
             "path": "SimObjects/Airplanes/FSLTL_E170_AAL/texture.AAL/texture.cfg",
             "size": 49,
             "date": 134046404874719358
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_E170_ACA/aircraft.cfg",
-            "size": 923,
-            "date": 134375417800031724
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_E170_ACA/model.ACA/model.cfg",
-            "size": 56,
-            "date": 134375417800036728
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_E170_ACA/texture.ACA/E170_T.PNG.dds",
-            "size": 22369796,
-            "date": 134375417800721716
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_E170_ACA/texture.ACA/E170_T.PNG.dds.json",
-            "size": 104,
-            "date": 134375417800726726
-        },
-        {
-            "path": "SimObjects/Airplanes/FSLTL_E170_ACA/texture.ACA/texture.cfg",
-            "size": 49,
-            "date": 134375417800731732
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_E170_BMA/aircraft.cfg",
@@ -92128,7 +91903,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_E190/aircraft.cfg",
             "size": 15673,
-            "date": 134412726806956130
+            "date": 134421237919481740
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_E190/engines.cfg",
@@ -93883,7 +93658,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_E290/aircraft.cfg",
             "size": 2054,
-            "date": 134412719582412014
+            "date": 134421237919491740
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_E290/engines.cfg",
@@ -94243,7 +94018,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_E75L/aircraft.cfg",
             "size": 3574,
-            "date": 134412719582337022
+            "date": 134421237919436740
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_E75L/engines.cfg",
@@ -94773,7 +94548,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_MD11F/aircraft.CFG",
             "size": 1282,
-            "date": 134412719582437010
+            "date": 134421237919506738
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_MD11F/engines.cfg",
@@ -95703,7 +95478,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_SF34/aircraft.cfg",
             "size": 16273,
-            "date": 134412719582457014
+            "date": 134421237919516740
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_SF34/engines.cfg",
@@ -95858,7 +95633,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_SF34F/aircraft.cfg",
             "size": 6543,
-            "date": 134412719582467012
+            "date": 134421237919521744
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_SF34F/engines.cfg",
@@ -96298,7 +96073,7 @@
         {
             "path": "SimObjects/Airplanes/FSLTL_SU95/aircraft.cfg",
             "size": 3533,
-            "date": 134412719582477004
+            "date": 134421237919531746
         },
         {
             "path": "SimObjects/Airplanes/FSLTL_SU95/engines.cfg",
